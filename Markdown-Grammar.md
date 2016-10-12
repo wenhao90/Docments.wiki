@@ -90,8 +90,9 @@ class SomeClass:
 ```
 
 ###脚注
-生成一个脚注[^footnote].
-  [^footnote]: 这里是 **脚注** 的 *内容*.
+生成一个脚注[^footnote].<br/>
+  脚注[^jiaozhu]
+  [^jiaozhu]: 这是一个脚注
   
 ### 目录
 用 `[TOC]`来生成目录：
