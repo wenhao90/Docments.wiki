@@ -46,6 +46,9 @@
 4.重命名磁盘上的文件
 >git mv README  README.md
 
+5.删除文件和目录
+>git clean -xdf
+
 ***
 
 ###分支操作
